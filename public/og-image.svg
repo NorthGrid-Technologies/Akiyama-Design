@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0a0c"/>
+
+  <!-- Subtle grid -->
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="rgba(168,212,230,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Ambient glow -->
+  <radialGradient id="glow" cx="60%" cy="40%" r="50%">
+    <stop offset="0%" stop-color="rgba(168,212,230,0.08)"/>
+    <stop offset="100%" stop-color="transparent"/>
+  </radialGradient>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Left border accent -->
+  <rect x="80" y="80" width="1" height="470" fill="rgba(168,212,230,0.15)"/>
+
+  <!-- Top line -->
+  <rect x="80" y="80" width="500" height="1" fill="rgba(168,212,230,0.15)"/>
+
+  <!-- JP character -->
+  <text x="980" y="520" font-family="serif" font-size="320" font-weight="200"
+        fill="rgba(168,212,230,0.04)" text-anchor="middle">秋</text>
+
+  <!-- Eyebrow -->
+  <text x="112" y="210" font-family="sans-serif" font-size="13" font-weight="400"
+        fill="rgba(168,212,230,0.5)" letter-spacing="6">ウェブデザイン · ロスサントス</text>
+
+  <!-- Main name -->
+  <text x="112" y="340" font-family="sans-serif" font-size="80" font-weight="300"
+        fill="#e8e8ee" letter-spacing="-2">AKIYAMA STUDIO</text>
+
+  <!-- Tagline -->
+  <text x="112" y="400" font-family="sans-serif" font-size="22" font-weight="300"
+        fill="rgba(232,232,238,0.45)">Web Design &amp; Development · Los Santos, San Andreas</text>
+
+  <!-- Bottom label -->
+  <text x="112" y="530" font-family="sans-serif" font-size="13" font-weight="400"
+        fill="rgba(168,212,230,0.4)" letter-spacing="4">YUKI AKIYAMA</text>
+
+  <!-- Ice line accent -->
+  <rect x="112" y="440" width="60" height="1" fill="rgba(168,212,230,0.4)"/>
+</svg>
